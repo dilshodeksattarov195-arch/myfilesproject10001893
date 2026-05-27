@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cachesetch",
+        "uuid": 2680488,
+        "checksum": "5yh1t5"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
